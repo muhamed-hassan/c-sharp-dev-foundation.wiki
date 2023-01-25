@@ -29,6 +29,10 @@ If you're a computer science undergraduate, no worries mate 😇 and be open alw
 * [Relational Databases Foundation](https://github.com/muhamed-hassan/foundation_relational_dbms)
   - Replace **MySQL Server** with [Microsoft SQL Server](https://en.wikipedia.org/wiki/Microsoft_SQL_Server)
   - Replace **JPA** with [Entity Framework](https://en.wikipedia.org/wiki/Entity_Framework)
+  - Drop those points from **Prerequisites**:
+    - _Self study and Independence_
+    - _Data Structures and Algorithms Introduction_
+    - _Foundation of Java Programming Language_
 
 ***
 

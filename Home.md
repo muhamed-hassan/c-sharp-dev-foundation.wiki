@@ -23,6 +23,8 @@ If you're a computer science undergraduate, no worries mate 😇 and be open alw
 # Base to start as a Junior C# Developer:
 
 * [C# Development Foundation](https://github.com/muhamed-hassan/c-sharp-dev-foundation) 
+  - [Prerequisites](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki#prerequisites)
+  - [Learning Plan](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/Learning-Plan)
 
 * [Relational Databases Foundation](https://github.com/muhamed-hassan/foundation_relational_dbms)
   - Replace **MySQL Server** with [Microsoft SQL Server](https://en.wikipedia.org/wiki/Microsoft_SQL_Server)

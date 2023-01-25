@@ -12,7 +12,7 @@
   - Replace **MySQL Server** with [Microsoft SQL Server](https://en.wikipedia.org/wiki/Microsoft_SQL_Server)
   - Replace **JPA** with [Entity Framework](https://en.wikipedia.org/wiki/Entity_Framework)
   - Drop those points from [**Prerequisites**](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki#prerequisites):
-    - _Data Structures and Algorithms Introduction_
+    - _Foundation of Data Structures and Algorithms in C++_
 
 ***
 

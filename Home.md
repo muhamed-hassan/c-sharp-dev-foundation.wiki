@@ -9,3 +9,17 @@
     - [Maps](https://en.wikipedia.org/wiki/Associative_array)
 
 ***
+
+# References:
+
+* [C# Programming Language - Wiki-Overview](https://en.wikipedia.org/wiki/C_Sharp_(programming_language))
+
+* .
+
+* .
+
+If you're a computer science undergraduate, no worries mate 😇 and be open always. Just follow the given [curriculum](https://en.wikipedia.org/wiki/Curriculum) via accredited [professors](https://en.wikipedia.org/wiki/Professor) in a [LEGAL university](https://en.wikipedia.org/wiki/University) which is controlled via a [Government](https://en.wikipedia.org/wiki/Government) worldwide and do their given lab-exercise besides following-up with their fellow [teaching assistants](https://en.wikipedia.org/wiki/Teaching_assistant)
+
+***
+
+Happy coding with [VS Code IDE](https://en.wikipedia.org/wiki/Visual_Studio_Code) 😍

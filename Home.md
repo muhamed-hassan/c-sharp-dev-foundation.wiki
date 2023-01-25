@@ -1,7 +1,5 @@
 # Base to start as a Junior C# Developer:
 
-* [Self study](https://www.wikihow.com/Be-Self-Learning) and [Independence](https://www.wikihow.com/Be-Independent) 🖊 💪
-
 * [Foundation of Data Structures and Algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro)
   - Put focus on:
     - [Lists](https://en.wikipedia.org/wiki/List_(abstract_data_type)) 

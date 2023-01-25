@@ -1,6 +1,6 @@
 Open lessons by order, then check the added links to start on.
 
-The main objective of this repository is to qualify yourself by getting `hands-on-experience` as much as you can before joining a [standalone corporate](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Extras) in the future as a [**Junior C# Developer**](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization).
+The main objective of this repository is to qualify yourself by getting `hands-on-experience` as much as you can before joining a [standalone corporate](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Extras) in the future as a **Junior C# Developer**.
 
 Happy learning 😉
 

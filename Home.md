@@ -22,4 +22,14 @@ If you're a computer science undergraduate, no worries mate 😇 and be open alw
 
 ***
 
+# Base to start as a Junior C# Developer:
+
+* [C# Development Foundation](https://github.com/muhamed-hassan/c-sharp-dev-foundation) 
+
+* [Relational Databases Foundation](https://github.com/muhamed-hassan/foundation_relational_dbms)
+  - Replace **MySQL Server** with [Microsoft SQL Server](https://en.wikipedia.org/wiki/Microsoft_SQL_Server)
+  - Replace **JPA** with [Entity Framework](https://en.wikipedia.org/wiki/Entity_Framework)
+
+***
+
 Happy coding with [VS Code IDE](https://en.wikipedia.org/wiki/Visual_Studio_Code) 😍

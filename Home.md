@@ -22,7 +22,7 @@ If you're a computer science undergraduate, no worries mate 😇 and be open alw
 
 # Base to start as a Junior C# Developer:
 
-* [C# Programming Foundation](https://github.com/muhamed-hassan/c-sharp-dev-foundation) 
+* [Foundation of C# Programming Language](https://github.com/muhamed-hassan/c-sharp-dev-foundation) 
   - [Prerequisites](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki#prerequisites)
   - [Learning Plan](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/Learning-Plan)
 

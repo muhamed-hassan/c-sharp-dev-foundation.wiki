@@ -1,9 +1,5 @@
 # Base to start as a Junior C# Developer:
 
-* [Basics of information technology](https://en.wikipedia.org/wiki/Information_technology)
-
-* [Computing](https://en.wikipedia.org/wiki/Computing)
-
 * [Foundation of Data Structures and Algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro)
   - Put focus on:
     - [Lists](https://en.wikipedia.org/wiki/List_(abstract_data_type)) 
@@ -25,6 +21,10 @@
 * [C# Programming Language - Wiki-Overview](https://en.wikipedia.org/wiki/C_Sharp_(programming_language))
 
 * [C# Programming Language - Wiki-Book](https://en.wikibooks.org/wiki/C_Sharp_Programming)
+
+* [Basics of information technology](https://en.wikipedia.org/wiki/Information_technology)
+
+* [Computing](https://en.wikipedia.org/wiki/Computing)
 
 * [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
 

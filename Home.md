@@ -1,3 +1,5 @@
+![HiRes](https://user-images.githubusercontent.com/17825804/221254785-41f46f6f-15ab-4723-9eaa-22e0121c2326.jpg)
+
 # Warning ⚠️:
 
 The main objective of this repository is to qualify yourself by getting `hands-on-experience` as much as you can before joining a [standalone corporate](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Extras) in the **future** as a **Junior C# Developer**.

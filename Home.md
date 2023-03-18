@@ -21,8 +21,6 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 * [Relational Databases Foundation](https://github.com/muhamed-hassan/foundation_relational_dbms)
   - Replace **MySQL Server** with [Microsoft SQL Server](https://en.wikipedia.org/wiki/Microsoft_SQL_Server)
   - Replace **JPA** with [Entity Framework](https://en.wikipedia.org/wiki/Entity_Framework)
-  - Drop those points from [**Prerequisites**](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki#prerequisites):
-    - _Foundation of Data Structures and Algorithms in C++_
 
 ***
 

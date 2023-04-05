@@ -38,6 +38,9 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 
 * [Computer Science](https://en.wikipedia.org/wiki/Computer_science)
 
+* [Why we need to use **main method/function to run the application** ?](https://en.wikipedia.org/wiki/Entry_point)
+  - [C# Section](https://en.wikipedia.org/wiki/Entry_point#C#) => Just ignore others and focus on C# one while reading but don't skip the introduction to understand more details regarding the application's entry point
+
 * [Debugging](https://en.wikipedia.org/wiki/Debugging) and [debugger](https://en.wikipedia.org/wiki/Debugger) usage with an [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment)
 
 If you're a computer science undergraduate, no worries mate 😇 and be open always. Just follow the given [curriculum](https://en.wikipedia.org/wiki/Curriculum) via accredited [professors](https://en.wikipedia.org/wiki/Professor) in a [LEGAL university](https://en.wikipedia.org/wiki/University) which is controlled via a [Government](https://en.wikipedia.org/wiki/Government) worldwide and do their given lab-exercise besides following-up with their fellow [teaching assistants](https://en.wikipedia.org/wiki/Teaching_assistant)

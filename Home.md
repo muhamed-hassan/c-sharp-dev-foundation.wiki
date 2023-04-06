@@ -6,7 +6,7 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 
 ***
 
-# Base to start:
+# [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
 * [Life Skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills)
 

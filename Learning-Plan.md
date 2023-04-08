@@ -66,3 +66,6 @@ Happy learning 😉
   - Regular Expressions
     - [Overview](https://en.wikipedia.org/wiki/Regular_expression)
     - [Quick Reference](https://learn.microsoft.com/en-us/dotnet/standard/base-types/regular-expression-language-quick-reference)
+
+* Lesson 12
+  - [Enums](https://www.w3schools.com/cs/cs_enums.php)

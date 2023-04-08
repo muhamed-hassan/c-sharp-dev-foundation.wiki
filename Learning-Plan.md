@@ -32,6 +32,13 @@ Happy learning 😉
   - [Namespaces](https://en.wikibooks.org/wiki/C_Sharp_Programming/Namespaces)
 
 * Lesson 6
+  - Arrays
+    - [Introduction](https://www.w3schools.com/cs/cs_arrays.php)
+    - [Iteration](https://www.w3schools.com/cs/cs_arrays_loop.php)
+    - [Sorting](https://www.w3schools.com/cs/cs_arrays_sort.php)
+    - [Multi-Dimensional](https://www.w3schools.com/cs/cs_arrays_multi.php)
+
+* Lesson 7
   - [Object Oriented Programming](https://en.wikipedia.org/wiki/Object-oriented_programming) (Modeling real world problems into mental models which will be translated later into C# code)
     - Concepts:
       - [Abstraction](https://en.wikipedia.org/wiki/Object-oriented_programming#Data_Abstraction), 
@@ -46,16 +53,16 @@ Happy learning 😉
     - [Interfaces](https://en.wikibooks.org/wiki/C_Sharp_Programming/Interfaces)
     - [Abstract classes](https://en.wikibooks.org/wiki/C_Sharp_Programming/Abstract_classes)
 
-* Lesson 7
+* Lesson 8
   - [Collections](https://en.wikibooks.org/wiki/C_Sharp_Programming/The_.NET_Framework/Collections)
 
-* Lesson 8
+* Lesson 9
   - [Exceptions Handling](https://en.wikibooks.org/wiki/C_Sharp_Programming/Exceptions)
 
-* Lesson 9
+* Lesson 10
   - [Generics](https://en.wikibooks.org/wiki/C_Sharp_Programming/Generics)    
 
-* Lesson 10
+* Lesson 11
   - Regular Expressions
     - [Overview](https://en.wikipedia.org/wiki/Regular_expression)
     - [Quick Reference](https://learn.microsoft.com/en-us/dotnet/standard/base-types/regular-expression-language-quick-reference)

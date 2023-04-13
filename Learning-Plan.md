@@ -69,3 +69,6 @@ Happy learning 😉
 
 * Lesson 12
   - [Enums](https://www.w3schools.com/cs/cs_enums.php)
+
+* Lesson 13
+  - [Files handling](https://www.w3schools.com/cs/cs_files.php)

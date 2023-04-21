@@ -1,0 +1,31 @@
+# [VS Code IDE](https://en.wikipedia.org/wiki/Visual_Studio_Code):
+
+### Install .Net SDK
+
+[Download link](https://aka.ms/vscDocs/dotnet/download)
+
+***
+
+### Add `C# Extension` to VS-Code IDE:
+
+**`File > Preferences > Extensions`**
+
+![image](https://user-images.githubusercontent.com/17825804/233657597-c9f1e169-3073-415b-8468-e557d2595b9b.png)
+
+***
+
+### Create a C# "Hello World" app: 
+
+* From command line: `dotnet new console -o C-sharp_Foundation` 
+
+**OR** 
+
+* Re-use the existing starter project by downloading it as a zip-file as below 
+
+![image](https://user-images.githubusercontent.com/17825804/233656419-9bcbd978-4c8f-4f04-ba58-0cef46c651b0.png)
+
+***
+
+### Open created project: 
+
+**`File > Open Folder`**

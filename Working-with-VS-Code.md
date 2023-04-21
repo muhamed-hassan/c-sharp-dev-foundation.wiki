@@ -53,6 +53,8 @@ namespace com.practice
 
 ## Run C# starter project to check the output of the written code:
 
+From command line: `dotnet run`
+
 ![Hello World](https://user-images.githubusercontent.com/17825804/233659070-667975de-6147-4950-9bfe-00ec84c2481d.png)
 
 

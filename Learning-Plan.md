@@ -19,7 +19,7 @@ Happy learning 😉
   - [Console Programming](https://en.wikibooks.org/wiki/C_Sharp_Programming/The_.NET_Framework/Console_Programming)
 
 * Lesson 2
-  - Data types
+  - [Data types](https://www.w3schools.com/cs/cs_data_types.php)
     - [Variables](https://en.wikibooks.org/wiki/C_Sharp_Programming/Variables)
 
 * Lesson 3

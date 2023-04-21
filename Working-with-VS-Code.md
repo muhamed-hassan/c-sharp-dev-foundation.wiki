@@ -33,3 +33,11 @@ From command line: `dotnet new console -o C-sharp_Foundation`
 ## Open created project: 
 
 **`File > Open Folder`**
+
+***
+
+## Run C# starter project to check the output of the written code:
+
+![Hello World](https://user-images.githubusercontent.com/17825804/233659070-667975de-6147-4950-9bfe-00ec84c2481d.png)
+
+

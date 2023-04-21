@@ -90,3 +90,6 @@ Happy learning 😉
 
 * Lesson 16
   - [interfaces](https://en.wikibooks.org/wiki/C_Sharp_Programming/Interfaces)
+
+* Lesson 17
+  - [Comments](https://www.w3schools.com/cs/cs_comments.php)

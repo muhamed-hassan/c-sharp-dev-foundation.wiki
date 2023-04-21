@@ -22,6 +22,21 @@ From command line: `dotnet new console -o C-sharp_Foundation`
 
 ![create c# console project](https://user-images.githubusercontent.com/17825804/233658714-488500ef-7c9a-4411-8ecf-82b430dcb3e8.png)
 
+If you gone through this option, then you have to replace the generated code inside `Program.cs` by the below one:
+
+```
+namespace com.practice
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Hello, World!");
+        }
+    }
+}
+```
+
 ### Option 2:
 
 * Re-use the existing starter project by downloading it as a zip-file as below 

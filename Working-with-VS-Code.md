@@ -55,6 +55,6 @@ namespace com.practice
 
 From command line: `dotnet run`
 
-![Hello World](https://user-images.githubusercontent.com/17825804/233659070-667975de-6147-4950-9bfe-00ec84c2481d.png)
+![image](https://user-images.githubusercontent.com/17825804/233660385-bd1a6688-1868-4c77-8b91-a97449f9547c.png)
 
 

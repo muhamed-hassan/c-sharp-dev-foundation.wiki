@@ -43,6 +43,18 @@ Happy learning 😉
     - [Multi-Dimensional](https://www.w3schools.com/cs/cs_arrays_multi.php)
 
 * Lesson 7
+  - [Methods (Functions)](https://www.w3schools.com/cs/cs_methods.php)
+    - [Parameters](https://www.w3schools.com/cs/cs_method_parameters.php)
+    - [Return data types](https://www.w3schools.com/cs/cs_method_parameters_return.php)
+
+* Lesson 8
+  - Objects:
+    - [Objects](https://en.wikibooks.org/wiki/C_Sharp_Programming/Objects)
+      - [Object Lifetime](https://en.wikibooks.org/wiki/C_Sharp_Programming/Object_Lifetime)
+      - [Constructors](https://www.w3schools.com/cs/cs_constructors.php)
+    - [Classes](https://en.wikibooks.org/wiki/C_Sharp_Programming/Classes)
+
+* Lesson 9
   - [Object Oriented Programming](https://www.w3schools.com/cs/cs_oop.php) AKA Modeling real world problems into mental models which will be translated later into C# code
     - Concepts:
       - [Abstraction](https://www.w3schools.com/cs/cs_abstract.php), 
@@ -50,29 +62,31 @@ Happy learning 😉
       - [Inheritance](https://www.w3schools.com/cs/cs_inheritance.php),
         - [More details](https://en.wikibooks.org/wiki/C_Sharp_Programming/Inheritance) 
       - [Polymorphism](https://www.w3schools.com/cs/cs_polymorphism.php), 
+        - [Overloading](https://www.w3schools.com/cs/cs_method_overloading.php)
       - [Encapsulation](https://en.wikibooks.org/wiki/C_Sharp_Programming/Encapsulation)
-    - [Objects](https://en.wikibooks.org/wiki/C_Sharp_Programming/Objects)
-      - [Object Lifetime](https://en.wikibooks.org/wiki/C_Sharp_Programming/Object_Lifetime)
-    - [Classes](https://en.wikibooks.org/wiki/C_Sharp_Programming/Classes)
-
-* Lesson 8
-  - [Collections](https://en.wikibooks.org/wiki/C_Sharp_Programming/The_.NET_Framework/Collections)
-
-* Lesson 9
-  - [Exceptions Handling](https://en.wikibooks.org/wiki/C_Sharp_Programming/Exceptions)
+        - [Access modifiers](https://www.w3schools.com/cs/cs_access_modifiers.php)
+        - [Class members](https://www.w3schools.com/cs/cs_class_members.php)
+        - [Properties](https://www.w3schools.com/cs/cs_properties.php)
 
 * Lesson 10
-  - [Generics](https://en.wikibooks.org/wiki/C_Sharp_Programming/Generics)    
+  - [Collections](https://en.wikibooks.org/wiki/C_Sharp_Programming/The_.NET_Framework/Collections)
 
 * Lesson 11
+  - [Exceptions Handling](https://en.wikibooks.org/wiki/C_Sharp_Programming/Exceptions)
+
+* Lesson 12
+  - [Generics](https://en.wikibooks.org/wiki/C_Sharp_Programming/Generics)    
+
+* Lesson 13
   - [Regular Expressions](https://en.wikipedia.org/wiki/Regular_expression)
     - [Quick Reference](https://learn.microsoft.com/en-us/dotnet/standard/base-types/regular-expression-language-quick-reference)
 
-* Lesson 12
+* Lesson 14
   - [Enums](https://www.w3schools.com/cs/cs_enums.php)
 
-* Lesson 13
-  - [Files handling](https://www.w3schools.com/cs/cs_files.php)
+* Lesson 15
+  - [File](https://en.wikipedia.org/wiki/File_system) handling
+    - [Tutorial](https://www.w3schools.com/cs/cs_files.php)
 
-* Lesson 14
+* Lesson 16
   - [interfaces](https://en.wikibooks.org/wiki/C_Sharp_Programming/Interfaces)

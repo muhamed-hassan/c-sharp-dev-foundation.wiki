@@ -27,7 +27,10 @@ Happy learning 😉
   - [Operators](https://en.wikibooks.org/wiki/C_Sharp_Programming/Operators)
 
 * Lesson 4
-  - [Flow of control](https://en.wikibooks.org/wiki/C_Sharp_Programming/Control)
+  - Flow of control
+    - [Conditionals (if, if-else, switch)](https://en.wikibooks.org/wiki/C_Sharp_Programming/Control#Conditional_statements)
+    - [Loops (while, do-while, for)](https://en.wikibooks.org/wiki/C_Sharp_Programming/Control#Iteration_statements)
+      - [break and continue](https://www.w3schools.com/cs/cs_break.php) 
 
 * Lesson 5
   - [Namespaces](https://en.wikibooks.org/wiki/C_Sharp_Programming/Namespaces)

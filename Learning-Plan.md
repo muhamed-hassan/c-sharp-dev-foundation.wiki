@@ -43,19 +43,17 @@ Happy learning 😉
     - [Multi-Dimensional](https://www.w3schools.com/cs/cs_arrays_multi.php)
 
 * Lesson 7
-  - [Object Oriented Programming](https://en.wikipedia.org/wiki/Object-oriented_programming) (Modeling real world problems into mental models which will be translated later into C# code)
+  - [Object Oriented Programming](https://www.w3schools.com/cs/cs_oop.php) AKA Modeling real world problems into mental models which will be translated later into C# code
     - Concepts:
-      - [Abstraction](https://en.wikipedia.org/wiki/Object-oriented_programming#Data_Abstraction), 
-      - [Inheritance](https://en.wikipedia.org/wiki/Object-oriented_programming#Composition,_inheritance,_and_delegation), 
-      - [Polymorphism](https://en.wikipedia.org/wiki/Object-oriented_programming#Polymorphism), 
-      - [Encapsulation](https://en.wikipedia.org/wiki/Object-oriented_programming#Encapsulation)
-    - [Object Lifetime](https://en.wikibooks.org/wiki/C_Sharp_Programming/Object_Lifetime)
+      - [Abstraction](https://www.w3schools.com/cs/cs_abstract.php), 
+        - [More details](https://en.wikibooks.org/wiki/C_Sharp_Programming/Abstract_classes)
+      - [Inheritance](https://www.w3schools.com/cs/cs_inheritance.php),
+        - [More details](https://en.wikibooks.org/wiki/C_Sharp_Programming/Inheritance) 
+      - [Polymorphism](https://www.w3schools.com/cs/cs_polymorphism.php), 
+      - [Encapsulation](https://en.wikibooks.org/wiki/C_Sharp_Programming/Encapsulation)
     - [Objects](https://en.wikibooks.org/wiki/C_Sharp_Programming/Objects)
+      - [Object Lifetime](https://en.wikibooks.org/wiki/C_Sharp_Programming/Object_Lifetime)
     - [Classes](https://en.wikibooks.org/wiki/C_Sharp_Programming/Classes)
-    - [Encapsulation](https://en.wikibooks.org/wiki/C_Sharp_Programming/Encapsulation)
-    - [Inheritance](https://en.wikibooks.org/wiki/C_Sharp_Programming/Inheritance)
-    - [Interfaces](https://en.wikibooks.org/wiki/C_Sharp_Programming/Interfaces)
-    - [Abstract classes](https://en.wikibooks.org/wiki/C_Sharp_Programming/Abstract_classes)
 
 * Lesson 8
   - [Collections](https://en.wikibooks.org/wiki/C_Sharp_Programming/The_.NET_Framework/Collections)
@@ -75,3 +73,6 @@ Happy learning 😉
 
 * Lesson 13
   - [Files handling](https://www.w3schools.com/cs/cs_files.php)
+
+* Lesson 14
+  - [interfaces](https://en.wikibooks.org/wiki/C_Sharp_Programming/Interfaces)

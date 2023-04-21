@@ -49,7 +49,7 @@ If you're a computer science undergraduate, no worries mate 😇 and be open alw
 
 ***
 
-Happy coding with [VS Code IDE](https://en.wikipedia.org/wiki/Visual_Studio_Code) 😍
+Happy coding with [VS Code IDE](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/Working-with-VS-Code) 😍
 
 ***
 

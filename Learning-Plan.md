@@ -64,8 +64,7 @@ Happy learning 😉
   - [Generics](https://en.wikibooks.org/wiki/C_Sharp_Programming/Generics)    
 
 * Lesson 11
-  - Regular Expressions
-    - [Overview](https://en.wikipedia.org/wiki/Regular_expression)
+  - [Regular Expressions](https://en.wikipedia.org/wiki/Regular_expression)
     - [Quick Reference](https://learn.microsoft.com/en-us/dotnet/standard/base-types/regular-expression-language-quick-reference)
 
 * Lesson 12

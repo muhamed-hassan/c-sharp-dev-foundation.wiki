@@ -21,6 +21,7 @@ Happy learning 😉
 * Lesson 2
   - [Data types](https://www.w3schools.com/cs/cs_data_types.php)
     - [Variables](https://en.wikibooks.org/wiki/C_Sharp_Programming/Variables)
+    - [Type casting](https://www.w3schools.com/cs/cs_type_casting.php)
 
 * Lesson 3
   - [Operators](https://en.wikibooks.org/wiki/C_Sharp_Programming/Operators)

@@ -28,8 +28,12 @@ Happy learning 😉
 
 * Lesson 4
   - Flow of control
-    - [Conditionals (if, if-else, switch)](https://en.wikibooks.org/wiki/C_Sharp_Programming/Control#Conditional_statements)
-    - [Loops (while, do-while, for)](https://en.wikibooks.org/wiki/C_Sharp_Programming/Control#Iteration_statements)
+    - Conditionals (if, if-else, switch)
+      - [if](https://www.w3schools.com/cs/cs_conditions.php), [if-else](https://www.w3schools.com/cs/cs_conditions_elseif.php)
+      - [switch](https://www.w3schools.com/cs/cs_switch.php)
+    - Loops (while, do-while, for)
+      - [while, do-while](https://www.w3schools.com/cs/cs_while_loop.php)
+      - [for](https://www.w3schools.com/cs/cs_for_loop.php)
       - [break and continue](https://www.w3schools.com/cs/cs_break.php) 
 
 * Lesson 5

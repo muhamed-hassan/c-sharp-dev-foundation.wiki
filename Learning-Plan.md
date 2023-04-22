@@ -40,11 +40,9 @@ Happy learning 😉
   - [Namespaces](https://en.wikibooks.org/wiki/C_Sharp_Programming/Namespaces)
 
 * Lesson 6
-  - Arrays
-    - [Introduction](https://www.w3schools.com/cs/cs_arrays.php)
-    - [Iteration](https://www.w3schools.com/cs/cs_arrays_loop.php)
-    - [Sorting](https://www.w3schools.com/cs/cs_arrays_sort.php)
-    - [Multi-Dimensional](https://www.w3schools.com/cs/cs_arrays_multi.php)
+  - [Arrays](https://www.w3schools.com/cs/cs_arrays.php)
+    - [Loop through an array](https://www.w3schools.com/cs/cs_arrays_loop.php)
+    - [Multidimensional arrays](https://www.w3schools.com/cs/cs_arrays_multi.php)
 
 * Lesson 7
   - [Methods (Functions)](https://www.w3schools.com/cs/cs_methods.php)
@@ -52,11 +50,8 @@ Happy learning 😉
     - [Return data types](https://www.w3schools.com/cs/cs_method_parameters_return.php)
 
 * Lesson 8
-  - Objects:
-    - [Objects](https://en.wikibooks.org/wiki/C_Sharp_Programming/Objects)
-      - [Object Lifetime](https://en.wikibooks.org/wiki/C_Sharp_Programming/Object_Lifetime)
-      - [Constructors](https://www.w3schools.com/cs/cs_constructors.php)
-    - [Classes](https://en.wikibooks.org/wiki/C_Sharp_Programming/Classes)
+  - [Classes/Objects](https://www.w3schools.com/cs/cs_classes.php)
+  - [Constructors](https://www.w3schools.com/cs/cs_constructors.php)
 
 * Lesson 9
   - [Object Oriented Programming](https://www.w3schools.com/cs/cs_oop.php) AKA Modeling real world problems into mental models which will be translated later into C# code
@@ -97,3 +92,5 @@ Happy learning 😉
 
 * Lesson 17
   - [Comments](https://www.w3schools.com/cs/cs_comments.php)
+
+

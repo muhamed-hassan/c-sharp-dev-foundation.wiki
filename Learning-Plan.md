@@ -13,14 +13,11 @@ Happy learning 😉
 ### Lessons:
 
 * Lesson 1
-  - [Introduction to C#](https://en.wikibooks.org/wiki/C_Sharp_Programming/Introduction)
-  - [Syntax](https://en.wikibooks.org/wiki/C_Sharp_Programming/Syntax)
-  - [Naming Convention](https://en.wikibooks.org/wiki/C_Sharp_Programming/Naming)
-  - [Console Programming](https://en.wikibooks.org/wiki/C_Sharp_Programming/The_.NET_Framework/Console_Programming)
+  - [Hello world to C#](https://www.w3schools.com/cs/cs_getstarted.php)
 
 * Lesson 2
   - [Data types](https://www.w3schools.com/cs/cs_data_types.php)
-    - [Variables](https://en.wikibooks.org/wiki/C_Sharp_Programming/Variables)
+    - [Variables](https://www.w3schools.com/cs/cs_variables.php)
     - [Type casting](https://www.w3schools.com/cs/cs_type_casting.php)
 
 * Lesson 3

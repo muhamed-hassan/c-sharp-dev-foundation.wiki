@@ -21,7 +21,10 @@ Happy learning 😉
     - [Type casting](https://www.w3schools.com/cs/cs_type_casting.php)
 
 * Lesson 3
-  - [Operators](https://en.wikibooks.org/wiki/C_Sharp_Programming/Operators)
+  - Operators:
+    - [Arithmetic](https://www.w3schools.com/cs/cs_operators.php)
+    - [Comparison](https://www.w3schools.com/cs/cs_operators_comparison.php)
+    - [Logical](https://www.w3schools.com/cs/cs_operators_logical.php)
 
 * Lesson 4
   - Flow of control

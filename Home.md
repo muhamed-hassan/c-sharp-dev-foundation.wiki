@@ -42,6 +42,8 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 
 * [Debugging](https://en.wikipedia.org/wiki/Debugging) and [debugger](https://en.wikipedia.org/wiki/Debugger) usage with an [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment)
 
+* [stuff from microsoft, if you have time](https://learn.microsoft.com/en-us/dotnet/csharp/)
+
 ***
 
 If you're a [computer science](https://github.com/muhamed-hassan/safe_planet/wiki/Faculty-of-Engineering) undergraduate, no worries mate 😇 and be open always. Just follow the given [curriculum](https://en.wikipedia.org/wiki/Curriculum) via accredited [professors](https://en.wikipedia.org/wiki/Professor) in a [LEGAL university](https://en.wikipedia.org/wiki/University) which is controlled via a [Government](https://en.wikipedia.org/wiki/Government) worldwide and do their given lab-exercise besides following-up with their fellow [teaching assistants](https://en.wikipedia.org/wiki/Teaching_assistant)

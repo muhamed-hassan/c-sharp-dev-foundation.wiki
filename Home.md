@@ -19,7 +19,7 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 * [Foundation of C# Programming Language](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/Learning-Plan)
 
 * [Relational Databases Foundation](https://github.com/muhamed-hassan/foundation_relational_dbms)
-  - Replace **MySQL Server** with [Microsoft SQL Server](https://en.wikipedia.org/wiki/Microsoft_SQL_Server)
+  - Replace **MySQL Server** with [Microsoft SQL Server](https://en.wikipedia.org/wiki/Microsoft_SQL_Server) using this [**`link`**](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/SQL-Server-tool)
 
 ***
 

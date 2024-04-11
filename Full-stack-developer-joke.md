@@ -1,3 +1,7 @@
+How the fuck a developer can be both frontend and backend developer at the same time with the same amount of salary with the same fake mind that can not follow up on the career path as monkeys 🙈 🙉 🙊 globally.
+
+***
+
 ![sharepoint](https://github.com/muhamed-hassan/c-sharp-dev-foundation/assets/17825804/7830edba-94d8-45e1-b84e-1a1cb9300c20)
 
 ![png-transparent-visual-basic-hd-logo](https://github.com/muhamed-hassan/c-sharp-dev-foundation/assets/17825804/e12290db-a441-4025-96d3-9fc78b955412)

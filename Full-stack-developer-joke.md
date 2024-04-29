@@ -9,3 +9,5 @@ How the fuck a developer can be both frontend and backend developer at the same 
 ![the-seo-guide-to-angular](https://github.com/muhamed-hassan/safe_planet/assets/17825804/c1c07fe6-2714-4e40-a179-cd1c23d57ff8)
 
 ![logo-bootstrap-2](https://github.com/muhamed-hassan/safe_planet/assets/17825804/b7710302-86ff-4350-8922-883c9ad005d4)
+
+![324101863-67441557-752b-438c-bad5-6d57630632cc](https://github.com/muhamed-hassan/c-sharp-dev-foundation/assets/17825804/c413e864-96d0-4be3-9f2c-366cab5332e9)

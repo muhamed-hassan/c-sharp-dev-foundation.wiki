@@ -11,10 +11,6 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 * [Life Skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills)
 
 * [Foundation of Data Structures and Algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro)
-  - Put focus on:
-    - [Lists](https://en.wikipedia.org/wiki/List_(abstract_data_type)) 
-    - [Sets](https://en.wikipedia.org/wiki/Set_(abstract_data_type))
-    - [Maps](https://en.wikipedia.org/wiki/Associative_array)
 
 * [Foundation of C# Programming Language](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/Learning-Plan)
 

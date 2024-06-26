@@ -52,7 +52,7 @@ Happy coding with [VS Code IDE](https://github.com/muhamed-hassan/c-sharp-dev-fo
 ***
 ***
 
-After preparation, check this [section](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/Technical-interview-questions) from technical [POV](https://en.wikipedia.org/wiki/Point_of_view_(philosophy)).
+**After preparation, check this** [`section`](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/Technical-interview-questions) **from technical** [`POV`](https://en.wikipedia.org/wiki/Point_of_view_(philosophy)).
 
 ***
 

@@ -50,6 +50,11 @@ If you're a [computer science](https://github.com/muhamed-hassan/safe_planet/wik
 Happy coding with [VS Code IDE](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/Working-with-VS-Code) 😍
 
 ***
+***
+
+After preparation, check this [section](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/Technical-interview-questions) from technical [POV](https://en.wikipedia.org/wiki/Point_of_view_(philosophy)).
+
+***
 
 ![visual-studio-code-logo-png-transparent](https://user-images.githubusercontent.com/17825804/219605387-faa9902c-01ab-4c93-8eb3-3badc57446b6.png)
 

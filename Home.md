@@ -6,6 +6,14 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 
 ***
 
+**Suggested duration:** 6 months
+
+Study during the spare times ⌛ between [semesters](https://en.wikipedia.org/wiki/Academic_term) to qualify 🧠 💪 yourself in the fastest possible time without [burning out](https://en.wikipedia.org/wiki/Occupational_burnout) yourself.
+
+Periodical practice is good to sharpen your skills along the time to avoid having a rusty hands.
+
+***
+
 # [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
 * [Life Skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills)

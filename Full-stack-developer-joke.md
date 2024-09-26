@@ -10,6 +10,8 @@ Full-stack developer word is coined to recycle fake money from it into the local
 
 ![Web Development with C#-roadmap](https://github.com/user-attachments/assets/07f5d0a9-5eaf-438b-8d4c-fdc65cc8d1db)
 
+![Full Stack NetCore Mastery-roadmap](https://github.com/user-attachments/assets/4b64df30-dd1d-4a79-a556-5467587647b9)
+
 ![sharepoint](https://github.com/muhamed-hassan/c-sharp-dev-foundation/assets/17825804/7830edba-94d8-45e1-b84e-1a1cb9300c20)
 
 ![png-transparent-visual-basic-hd-logo](https://github.com/muhamed-hassan/c-sharp-dev-foundation/assets/17825804/e12290db-a441-4025-96d3-9fc78b955412)

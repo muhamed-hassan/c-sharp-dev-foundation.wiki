@@ -92,5 +92,6 @@ Happy learning 😉
 
 * Lesson 17
   - [Comments](https://www.w3schools.com/cs/cs_comments.php)
+  - [Reserved keywords](https://en.wikibooks.org/wiki/C_Sharp_Programming/Keywords)
 
 

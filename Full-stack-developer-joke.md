@@ -23,3 +23,6 @@ Full-stack developer word is coined to recycle fake money from it into the local
 ![324101863-67441557-752b-438c-bad5-6d57630632cc](https://github.com/muhamed-hassan/c-sharp-dev-foundation/assets/17825804/c413e864-96d0-4be3-9f2c-366cab5332e9)
 
 ![HIMBVvhNz2kLVA8q1Ov2K5QCX4aCW9cDLgMJ1XST](https://github.com/muhamed-hassan/c-sharp-dev-foundation/assets/17825804/517bee49-5a19-4fdc-99d9-56e7e14193c9)
+
+![Elixir Programming Language Mastery-roadmap](https://github.com/user-attachments/assets/4595d0ba-fc31-4ff8-aa56-24fde0e28682)
+

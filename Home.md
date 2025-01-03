@@ -36,7 +36,7 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 * [C# 11 and .NET 7](https://drive.google.com/file/d/1hJiIuELhywAKOQW4xudYEr5BYinBX0G6/view?usp=sharing)
 
-* [Head First C# - 2024](https://drive.google.com/file/d/1hhiHU1MZ-ypmM6B1qYZ7Wk4AVzq47mc8/view?usp=sharing)
+* [Head First C#](https://drive.google.com/file/d/1hhiHU1MZ-ypmM6B1qYZ7Wk4AVzq47mc8/view?usp=sharing)
 
 * [Basics of information technology](https://en.wikipedia.org/wiki/Information_technology)
 

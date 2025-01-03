@@ -34,6 +34,8 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 * [C# Programming Language - Wiki-Book](https://en.wikibooks.org/wiki/C_Sharp_Programming)
 
+* [C# 11 and .NET 7](https://drive.google.com/file/d/1hJiIuELhywAKOQW4xudYEr5BYinBX0G6/view?usp=sharing)
+
 * [Basics of information technology](https://en.wikipedia.org/wiki/Information_technology)
 
 * [Computing](https://en.wikipedia.org/wiki/Computing)

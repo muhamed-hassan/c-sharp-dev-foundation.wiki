@@ -7,3 +7,8 @@
 * What are the different [HTTP methods](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods) with an example of their optimal use cases? 
 
 `For your information, this kind of interview 🤝 should have pen 🖊 and paper 🗒 📄 to visualize the understanding of those concepts in practice`
+
+***
+***
+
+![knight_by_gmorales103_dgq7kfe-pre](https://github.com/user-attachments/assets/a4557517-8c40-4548-bb8b-a350542a77e5)

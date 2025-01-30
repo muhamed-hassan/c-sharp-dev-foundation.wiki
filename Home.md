@@ -21,6 +21,7 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 * [Foundation of Data Structures and Algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro)
 
 * [Foundation of C# Programming Language](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/Learning-Plan)
+  - [Lab exercises](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/Lab-exercises-of-C%23)
 
 * [Relational Databases Foundation](https://github.com/muhamed-hassan/foundation_relational_dbms)
   - Replace **MySQL Server** with [Microsoft SQL Server](https://en.wikipedia.org/wiki/Microsoft_SQL_Server) using this [**`link`**](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/SQL-Server-tool)

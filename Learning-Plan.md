@@ -64,6 +64,7 @@ Happy learning 😉
         - [Access modifiers](https://www.w3schools.com/cs/cs_access_modifiers.php)
         - [Class members](https://www.w3schools.com/cs/cs_class_members.php)
         - [Properties](https://www.w3schools.com/cs/cs_properties.php)
+  - Software engineering [[Class diagram](https://en.wikipedia.org/wiki/Class_diagram)]
 
 * Lesson 10
   - [Collections](https://en.wikibooks.org/wiki/C_Sharp_Programming/The_.NET_Framework/Collections)

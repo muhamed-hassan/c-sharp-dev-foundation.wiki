@@ -74,3 +74,8 @@ Happy coding with [VS Code IDE](https://github.com/muhamed-hassan/c-sharp-dev-fo
 ![visual-studio-code-logo-png-transparent](https://user-images.githubusercontent.com/17825804/219605387-faa9902c-01ab-4c93-8eb3-3badc57446b6.png)
 
 ![yXcuuHCSUCR82Qlh1aSk_Work_smart](https://user-images.githubusercontent.com/17825804/227780918-254d3055-5e5c-4c32-8400-456c48753d39.jpg)
+
+***
+***
+
+[Recommended quiet places to calm you a bit if you need](https://github.com/muhamed-hassan/safe_planet/wiki/Quiet-places-to-calm-you-a-bit-if-you-need) 🌍 ✅ 💯

@@ -1,4 +1,4 @@
-![HiRes](https://user-images.githubusercontent.com/17825804/221254785-41f46f6f-15ab-4723-9eaa-22e0121c2326.jpg)
+![NET-1](https://github.com/user-attachments/assets/fa1bdabe-64f3-4b90-ae90-d21890d2bb08)
 
 # Warning ⚠️:
 

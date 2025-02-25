@@ -76,4 +76,4 @@ Happy coding with [VS Code IDE](https://github.com/muhamed-hassan/c-sharp-dev-fo
 ***
 ***
 
-[Recommended quiet places to calm you a bit if you need](https://github.com/muhamed-hassan/safe_planet/wiki/Quiet-places-to-calm-you-a-bit-if-you-need) 🌍 ✅ 💯
+# [Recommended quiet places to calm you a bit if you need](https://github.com/muhamed-hassan/safe_planet/wiki/Quiet-places-to-calm-you-a-bit-if-you-need) 🌍 ✅ 💯

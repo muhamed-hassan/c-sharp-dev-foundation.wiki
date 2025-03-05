@@ -1,3 +1,5 @@
+![visual-studio-code-logo-png-transparent](https://user-images.githubusercontent.com/17825804/219605387-faa9902c-01ab-4c93-8eb3-3badc57446b6.png)
+
 # [VS Code IDE](https://en.wikipedia.org/wiki/Visual_Studio_Code):
 
 ## Install .Net SDK

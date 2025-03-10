@@ -93,4 +93,9 @@ Happy learning 😉
   - [Comments](https://www.w3schools.com/cs/cs_comments.php)
   - [Reserved keywords](https://en.wikibooks.org/wiki/C_Sharp_Programming/Keywords)
 
+* Lesson 18
+  - Memory management
+    - What is the GC?
+    - What is the stack?
+    - What is the heap?
 

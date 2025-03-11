@@ -1,1 +1,5 @@
-TODO
+# Example:
+
+```
+int variableName = 10;
+```

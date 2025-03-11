@@ -6,6 +6,8 @@
 Object objectName = new Object();
 ```
 
+![Memory management in high level programming languages on allocating composite data types in memory](https://github.com/user-attachments/assets/0124ef60-2127-42d6-b522-65ac985aa754)
+
 ### Deallocate an allocated object from the heap:
 
 ```

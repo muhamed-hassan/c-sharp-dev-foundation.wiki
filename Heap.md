@@ -13,3 +13,5 @@ Object objectName = new Object();
 ```
 objectName = null; // later the GC will reclaim the unreferred allocated objects
 ```
+
+![Memory management in high level programming languages on deallocating composite data types from memory](https://github.com/user-attachments/assets/6bf99b27-7a31-4546-9c2f-aa57da03b3ea)

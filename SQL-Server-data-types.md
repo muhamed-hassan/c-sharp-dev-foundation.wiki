@@ -1,7 +1,8 @@
-# String Data Types:
+# String data types:
 
-<table class="ws-table-all notranslate">
-    <tbody><tr>
+<table>
+  <tbody>
+    <tr>
       <th style="width:20%">Data type</th>
       <th>Description</th>
       <th>Max char length</th>
@@ -61,15 +62,17 @@
       <td>2GB</td>
       <td>&nbsp;</td>
     </tr>
-    </tbody></table>
+  </tbody>
+</table>
 
 ***
 ***
 
-# Numeric Data Types:
+# Numeric data types:
 
-<table class="ws-table-all notranslate">
-    <tbody><tr>
+<table>
+  <tbody>
+    <tr>
       <th style="width:20%">Data type</th>
       <th>Description</th>
       <th style="width:10%">Storage</th>
@@ -101,18 +104,22 @@
     </tr>
     <tr>
       <td>decimal(p,s)</td>
-      <td>Fixed precision and scale numbers.
-      <p>Allows numbers from -10^38 +1 to 10^38 –1.</p>
-  <p>The p parameter indicates the maximum total number of digits that can  be stored (both to the left and to the right of the decimal point). p  must be a value from 1 to 38. Default is 18.</p>
-  <p>The s parameter indicates the maximum number of digits stored to the  right of the decimal point. s must be a value from 0 to p. Default value  is 0</p></td>
+      <td>
+        Fixed precision and scale numbers.
+        <p>Allows numbers from -10^38 +1 to 10^38 –1.</p>
+        <p>The p parameter indicates the maximum total number of digits that can  be stored (both to the left and to the right of the decimal point). p  must be a value from 1 to 38. Default is 18.</p>
+        <p>The s parameter indicates the maximum number of digits stored to the  right of the decimal point. s must be a value from 0 to p. Default value  is 0</p>
+      </td>
       <td>5-17 bytes</td>
     </tr>
     <tr>
       <td>numeric(p,s)</td>
-      <td>Fixed precision and scale numbers.
-      <p>Allows numbers from -10^38 +1 to 10^38 –1.</p>
-  <p>The p parameter indicates the maximum total number of digits that can  be stored (both to the left and to the right of the decimal point). p  must be a value from 1 to 38. Default is 18.</p>
-  <p>The s parameter indicates the maximum number of digits stored to the  right of the decimal point. s must be a value from 0 to p. Default value  is 0</p></td>
+      <td>
+        Fixed precision and scale numbers.
+        <p>Allows numbers from -10^38 +1 to 10^38 –1.</p>
+        <p>The p parameter indicates the maximum total number of digits that can  be stored (both to the left and to the right of the decimal point). p  must be a value from 1 to 38. Default is 18.</p>
+        <p>The s parameter indicates the maximum number of digits stored to the  right of the decimal point. s must be a value from 0 to p. Default value  is 0</p>
+      </td>
       <td>5-17 bytes</td>
     </tr>
     <tr>
@@ -127,7 +134,10 @@
     </tr>
     <tr>
       <td>float(n)</td>
-      <td>Floating precision number data from -1.79E + 308 to 1.79E + 308.<p>The   n parameter indicates whether the field should hold 4 or 8 bytes.   float(24) holds a 4-byte field and float(53) holds an 8-byte field.   Default value of n is 53.</p></td>
+      <td>
+        Floating precision number data from -1.79E + 308 to 1.79E + 308.
+        <p> The n parameter indicates whether the field should hold 4 or 8 bytes. float(24) holds a 4-byte field and float(53) holds an 8-byte field. Default value of n is 53. </p>
+      </td>
       <td>4 or 8 bytes</td>
     </tr>
     <tr>
@@ -135,12 +145,13 @@
       <td>Floating precision number data from -3.40E + 38 to 3.40E + 38</td>
       <td>4 bytes</td>
     </tr>
-  </tbody></table>
+  </tbody>
+</table>
 
 ***
 ***
 
-# Date and Time Data Types:
+# Date and time data types:
 
 <table class="ws-table-all notranslate">
     <tbody><tr>

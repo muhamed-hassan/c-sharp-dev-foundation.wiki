@@ -25,6 +25,7 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 * [Relational Databases Foundation](https://github.com/muhamed-hassan/foundation_relational_dbms)
   - Replace **MySQL Server** with [Microsoft SQL Server](https://en.wikipedia.org/wiki/Microsoft_SQL_Server) using this [**`link`**](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/SQL-Server-tool)
+  - [SQL Server data types](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/SQL-Server-data-types)
   - Starting from **Senior** level, you can go for [ORM](https://en.wikipedia.org/wiki/Entity_Framework) stuff from your context
 
 ***

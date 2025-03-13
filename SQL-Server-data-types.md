@@ -99,7 +99,7 @@
     </tr>
     <tr>
       <td>bigint</td>
-      <td>Allows whole numbers between -9,223,372,036,854,775,808 and   9,223,372,036,854,775,807 </td>
+      <td>Allows whole numbers between -9,223,372,036,854,775,808 and 9,223,372,036,854,775,807 </td>
       <td>8 bytes</td>
     </tr>
     <tr>
@@ -118,18 +118,18 @@
         Fixed precision and scale numbers.
         <p>Allows numbers from -10^38 +1 to 10^38 –1.</p>
         <p>The p parameter indicates the maximum total number of digits that can  be stored (both to the left and to the right of the decimal point). p  must be a value from 1 to 38. Default is 18.</p>
-        <p>The s parameter indicates the maximum number of digits stored to the  right of the decimal point. s must be a value from 0 to p. Default value  is 0</p>
+        <p>The s parameter indicates the maximum number of digits stored to the right of the decimal points must be a value from 0 to p. Default value  is 0</p>
       </td>
       <td>5-17 bytes</td>
     </tr>
     <tr>
       <td>smallmoney</td>
-      <td>Monetary data from -214,748.3648 to 214,748.3647 </td>
+      <td>Monetary data from -214,748.3648 to 214,748.3647</td>
       <td>4 bytes</td>
     </tr>
     <tr>
       <td>money</td>
-      <td>Monetary data from -922,337,203,685,477.5808 to   922,337,203,685,477.5807</td>
+      <td>Monetary data from -922,337,203,685,477.5808 to 922,337,203,685,477.5807</td>
       <td>8 bytes</td>
     </tr>
     <tr>
@@ -153,20 +153,21 @@
 
 # Date and time data types:
 
-<table class="ws-table-all notranslate">
-    <tbody><tr>
+<table>
+  <tbody>
+    <tr>
       <th style="width:20%">Data type</th>
       <th>Description</th>
       <th style="width:10%">Storage</th>
     </tr>
     <tr>
       <td>datetime</td>
-      <td>From January 1, 1753 to December 31, 9999 with an accuracy of 3.33   milliseconds</td>
+      <td>From January 1, 1753 to December 31, 9999 with an accuracy of 3.33 milliseconds</td>
       <td>8 bytes</td>
     </tr>
     <tr>
       <td>datetime2</td>
-      <td>From January 1, 0001 to December 31, 9999 with an accuracy of 100   nanoseconds</td>
+      <td>From January 1, 0001 to December 31, 9999 with an accuracy of 100 nanoseconds</td>
       <td>6-8 bytes</td>
     </tr>
     <tr>
@@ -191,7 +192,10 @@
     </tr>
     <tr>
       <td>timestamp</td>
-      <td>Stores a unique number that gets updated every time a row gets created   or modified. The timestamp value is based upon an internal clock and does   not correspond to real time. Each table may have only one timestamp   variable</td>
+      <td>
+        Stores a unique number that gets updated every time a row gets created or modified. The timestamp value is based upon an internal clock and does not correspond to real time. Each table may have only one timestamp variable.
+      </td>
       <td>&nbsp;</td>
     </tr>
-  </tbody></table>
+  </tbody>
+</table>

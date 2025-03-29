@@ -77,6 +77,8 @@ If you're a [computer science](https://github.com/muhamed-hassan/safe_planet/wik
 
 * [Git](https://github.com/muhamed-hassan/code_review_guideline/wiki/work%E2%80%90routine)
 
+* Connectors with other DBs shall be used locally to maintain a stable data state and have full control over them, then shut them down if they are not needed to avoid a lot of [computer's resources](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Computer-Resources) consumption
+
 ***
 ***
 

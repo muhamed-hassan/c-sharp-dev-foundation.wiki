@@ -36,7 +36,7 @@ From command line: `dotnet new console --use-program-main -o C-sharp_Project`
 
 * Re-use the existing starter project by downloading it as a zip-file as below 
 
-![image](https://user-images.githubusercontent.com/17825804/233656419-9bcbd978-4c8f-4f04-ba58-0cef46c651b0.png)
+![image](https://github.com/user-attachments/assets/411ddb08-904d-4fb2-bb7b-caa417785fbf)
 
 ***
 

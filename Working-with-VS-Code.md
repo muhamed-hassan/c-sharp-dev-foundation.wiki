@@ -28,24 +28,9 @@
 
 ### Option 1:
 
-From command line: `dotnet new console -o C-sharp_Foundation` 
+From command line: `dotnet new console --use-program-main -o C-sharp_Project` 
 
-![create c# console project](https://user-images.githubusercontent.com/17825804/233658714-488500ef-7c9a-4411-8ecf-82b430dcb3e8.png)
-
-If you gone through this option, then you have to replace the generated code inside `Program.cs` by the below one:
-
-```
-namespace com.practice
-{
-    class Program
-    {
-        static void Main(string[] args)
-        {
-            Console.WriteLine("Hello, World!");
-        }
-    }
-}
-```
+![create new project](https://github.com/user-attachments/assets/825d2a27-b874-4838-b3bb-7d4484d371fa)
 
 ### Option 2:
 
@@ -63,8 +48,15 @@ namespace com.practice
 
 ## Run C# starter project to check the output of the written code:
 
-From command line: `dotnet run`
+From command line: 
 
-![image](https://user-images.githubusercontent.com/17825804/233660385-bd1a6688-1868-4c77-8b91-a97449f9547c.png)
+```
+cd C-sharp_Project
+dotnet run
+```
+
+![run a project](https://github.com/user-attachments/assets/1ef8b7ad-506d-40c5-b911-72bebd772ab6)
+
+
 
 

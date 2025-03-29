@@ -2,6 +2,12 @@
 
 # [VS Code IDE](https://en.wikipedia.org/wiki/Visual_Studio_Code):
 
+### [Download the IDE](https://code.visualstudio.com/download)
+
+![image](https://github.com/user-attachments/assets/e81db6bc-90d4-4b22-9c1c-0bd49f77f571)
+
+***
+
 ## Install .Net SDK
 
 [Download link](https://aka.ms/vscDocs/dotnet/download)

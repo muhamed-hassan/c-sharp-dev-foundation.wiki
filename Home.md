@@ -32,9 +32,8 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 # References:
 
-* C# Programming Language
-  - [C# Programming Language - Wiki](https://en.wikipedia.org/wiki/C_Sharp_(programming_language))
-  - [C# Programming Language - Wiki-Book](https://en.wikibooks.org/wiki/C_Sharp_Programming)
+* C# programming language
+  - [C# programming language - Wikibook](https://en.wikibooks.org/wiki/C_Sharp_Programming)
   - [C# 11 and .NET 7](https://drive.google.com/file/d/1hJiIuELhywAKOQW4xudYEr5BYinBX0G6/view?usp=sharing)
   - [Runtime of C#](https://en.wikipedia.org/wiki/.NET)
 

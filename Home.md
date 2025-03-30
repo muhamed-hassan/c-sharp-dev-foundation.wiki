@@ -51,7 +51,8 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 * [Debugging](https://en.wikipedia.org/wiki/Debugging) and [debugger](https://en.wikipedia.org/wiki/Debugger) usage with an [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment)
 
-* [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
+* [Web service](https://en.wikipedia.org/wiki/Web_service)
+  - [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
   - [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol)
   - [MIME Types](https://en.wikipedia.org/wiki/Media_type)
 

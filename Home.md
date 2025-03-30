@@ -38,13 +38,11 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 * [Computer Science](https://en.wikipedia.org/wiki/Computer_science)
 
-* [C# Programming Language - Wiki-Overview](https://en.wikipedia.org/wiki/C_Sharp_(programming_language))
-
-* [C# Programming Language - Wiki-Book](https://en.wikibooks.org/wiki/C_Sharp_Programming)
-
-* [C# 11 and .NET 7](https://drive.google.com/file/d/1hJiIuELhywAKOQW4xudYEr5BYinBX0G6/view?usp=sharing)
-
-* [Runtime of C#](https://en.wikipedia.org/wiki/.NET)
+* C# Programming Language
+  - [C# Programming Language - Wiki](https://en.wikipedia.org/wiki/C_Sharp_(programming_language))
+  - [C# Programming Language - Wiki-Book](https://en.wikibooks.org/wiki/C_Sharp_Programming)
+  - [C# 11 and .NET 7](https://drive.google.com/file/d/1hJiIuELhywAKOQW4xudYEr5BYinBX0G6/view?usp=sharing)
+  - [Runtime of C#](https://en.wikipedia.org/wiki/.NET)
 
 * [Why we need to use **main method/function to run the application** ?](https://en.wikipedia.org/wiki/Entry_point)
   - [C# Section](https://en.wikipedia.org/wiki/Entry_point#C#) => Just ignore others and focus on C# one while reading but don't skip the introduction to understand more details regarding the application's entry point

@@ -55,7 +55,8 @@ cd C-sharp_Project
 dotnet run
 ```
 
-![run a project](https://github.com/user-attachments/assets/1ef8b7ad-506d-40c5-b911-72bebd772ab6)
+![image y](https://github.com/user-attachments/assets/93e933eb-ac51-420f-95f4-a02a8e48f456)
+
 
 
 

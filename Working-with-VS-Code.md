@@ -30,7 +30,7 @@
 
 From command line: `dotnet new console --use-program-main -o C-sharp_Project` 
 
-![create new project](https://github.com/user-attachments/assets/825d2a27-b874-4838-b3bb-7d4484d371fa)
+![image X](https://github.com/user-attachments/assets/33688320-eb51-4516-bd5d-b5da59357599)
 
 ### Option 2:
 

@@ -46,6 +46,7 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
   - [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
   - [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol)
   - [MIME Types](https://en.wikipedia.org/wiki/Media_type)
+  - [JSON](https://en.wikipedia.org/wiki/JSON)
 
 * [IIS application server](https://en.wikipedia.org/wiki/Internet_Information_Services)
 

@@ -13,6 +13,7 @@ Happy learning 😉
 ### Lessons:
 
 * Lesson 1
+  - [Overview](https://en.wikipedia.org/wiki/C_Sharp_(programming_language))
   - [Hello world to C#](https://www.w3schools.com/cs/cs_getstarted.php)
 
 * Lesson 2

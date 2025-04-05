@@ -4,6 +4,10 @@
 
 ***
 
+![csharp-compilation-process](https://github.com/user-attachments/assets/577bd5f9-8ba5-4b21-a888-4e129f87cb26)
+
+***
+
 Open lessons by order, then check the added links to start on.
 
 Happy learning 😉

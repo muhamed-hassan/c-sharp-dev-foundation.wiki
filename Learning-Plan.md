@@ -94,19 +94,16 @@ Happy learning 😉
     - [Tutorial](https://www.w3schools.com/cs/cs_files.php)
 
 * Lesson 16
-  - [interfaces](https://en.wikibooks.org/wiki/C_Sharp_Programming/Interfaces)
-
-* Lesson 17
   - [Comments](https://www.w3schools.com/cs/cs_comments.php)
   - [Reserved keywords](https://en.wikibooks.org/wiki/C_Sharp_Programming/Keywords)
 
-* Lesson 18
+* Lesson 17
   - Memory management
     - What is the [GC](https://github.com/muhamed-hassan/safe_planet/wiki/Garbage-collection-in-high-level-programming-languages)?
     - What is the [stack](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/Stack)?
     - What is the [heap](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/Heap)?
 
-* Lesson 19
+* Lesson 18
   - [List of unicode characters](https://en.wikipedia.org/wiki/List_of_Unicode_characters)
 
 ***

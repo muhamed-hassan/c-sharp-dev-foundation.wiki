@@ -105,6 +105,7 @@ Happy learning 😉
 
 * Lesson 18
   - [List of unicode characters](https://en.wikipedia.org/wiki/List_of_Unicode_characters)
+  - [What is an attribute?](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/attributes)
 
 ***
 ***

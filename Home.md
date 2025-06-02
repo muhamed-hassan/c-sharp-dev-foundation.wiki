@@ -42,20 +42,6 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 * [Debugging](https://en.wikipedia.org/wiki/Debugging) and [debugger](https://en.wikipedia.org/wiki/Debugger) usage with an [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment)
 
-* [Web service](https://en.wikipedia.org/wiki/Web_service)
-  - [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
-  - [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol)
-  - [MIME Types](https://en.wikipedia.org/wiki/Media_type)
-  - [JSON](https://en.wikipedia.org/wiki/JSON)
-  - [URL](https://en.wikipedia.org/wiki/URL)
-
-* [IIS application server](https://en.wikipedia.org/wiki/Internet_Information_Services)
-
-* After mastering the basics of C# programming language, you can explore the `ASP.NET development framework` further as below:
-  - [Entity framework](https://en.wikipedia.org/wiki/Entity_Framework)
-  - [ASP.NET core](https://en.wikipedia.org/wiki/ASP.NET_Core)
-  - [ASP.NET MVC](https://en.wikipedia.org/wiki/ASP.NET_MVC)
-
 ***
 
 If you're a [computer science](https://github.com/muhamed-hassan/safe_planet/wiki/Faculty-of-Engineering) undergraduate, no worries mate 😇 and be open always. Just follow the given [curriculum](https://en.wikipedia.org/wiki/Curriculum) via accredited [professors](https://en.wikipedia.org/wiki/Professor) in a [LEGAL university](https://en.wikipedia.org/wiki/University) which is controlled via a [Government](https://en.wikipedia.org/wiki/Government) worldwide and do their given lab-exercise besides following-up with their fellow [teaching assistants](https://en.wikipedia.org/wiki/Teaching_assistant)
@@ -74,11 +60,6 @@ If you're a [computer science](https://github.com/muhamed-hassan/safe_planet/wik
 * [Git](https://github.com/muhamed-hassan/code_review_guideline/wiki/work%E2%80%90routine)
 
 * Connectors with other DBs shall be used locally to maintain a stable data state and have full control over them, then shut them down if they are not needed to avoid a lot of [computer's resources](https://github.com/muhamed-hassan/ds_algo_intro/wiki/Computer-Resources) consumption
-
-***
-***
-
-**After preparation, check this** [`section`](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/Technical-interview-questions) **from technical** [`POV`](https://en.wikipedia.org/wiki/Point_of_view_(philosophy)).
 
 ***
 

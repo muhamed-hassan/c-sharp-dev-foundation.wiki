@@ -63,7 +63,7 @@ If you're a [computer science](https://github.com/muhamed-hassan/safe_planet/wik
 
 ***
 
-After mastering the basics of C# programming language, you can explore the [`ASP.NET development framework`](https://github.com/muhamed-hassan/c-sharp-backend-program) further.
+After mastering the basics of C# programming language, you can start with this [backend program](https://github.com/muhamed-hassan/c-sharp-backend-program).
 
 ***
 

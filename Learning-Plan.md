@@ -8,6 +8,13 @@
 
 ***
 
+# C# programming language manufacturing purpose:
+
+Developing applications with estimated stable loads in nature that will be deployed later on backend servers.
+
+***
+***
+
 Open lessons by order, then check the added links to start on.
 
 Happy learning 😉

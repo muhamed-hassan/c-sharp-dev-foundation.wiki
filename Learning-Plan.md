@@ -97,7 +97,11 @@ Happy learning 😉
   - [Enums](https://www.w3schools.com/cs/cs_enums.php)
 
 * Lesson 15
-  - [File](https://en.wikipedia.org/wiki/File_system) handling
+  - OS topics about files handling:
+    - What is a [file](https://en.wikipedia.org/wiki/File_system)?
+    - What is a [file format](https://en.wikipedia.org/wiki/File_format)?
+    - What is a [file extension](https://en.wikipedia.org/wiki/Filename_extension)?
+  - File handling using programming:
     - [Tutorial](https://www.w3schools.com/cs/cs_files.php)
 
 * Lesson 16

@@ -27,6 +27,7 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 * [Foundation of C# Programming Language](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/Learning-Plan)
   - [Lab exercises](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/Lab-exercises-of-C%23)
+  - [How to debug C# applications using VS-Code IDE?](https://code.visualstudio.com/docs/csharp/debugging)
 
 * [Relational Databases Foundation](https://github.com/muhamed-hassan/foundation_relational_dbms)
   - Replace **MySQL Server** with [Microsoft SQL Server](https://en.wikipedia.org/wiki/Microsoft_SQL_Server) using this [**`link`**](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/SQL-Server-tool)

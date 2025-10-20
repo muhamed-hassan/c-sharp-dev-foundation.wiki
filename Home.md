@@ -13,12 +13,17 @@ Study during the spare times ⌛ between [semesters](https://en.wikipedia.org/wi
 Periodical practice is good to sharpen your skills along the time to avoid having a rusty hands.
 
 ***
+***
 
-# [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
+# Prerequisites:
 
 * [Life Skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills)
 
 * [Foundation of Data Structures and Algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro)
+
+***
+
+# [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
 * [Foundation of C# Programming Language](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/Learning-Plan)
   - [Lab exercises](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/Lab-exercises-of-C%23)
@@ -36,11 +41,6 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
   - [C# programming language - Wikibook](https://en.wikibooks.org/wiki/C_Sharp_Programming)
   - [C# 11 and .NET 7](https://drive.google.com/file/d/1hJiIuELhywAKOQW4xudYEr5BYinBX0G6/view?usp=sharing)
   - [Runtime of C#](https://en.wikipedia.org/wiki/.NET)
-
-* [Why we need to use **main method/function to run the application** ?](https://en.wikipedia.org/wiki/Entry_point)
-  - [C# Section](https://en.wikipedia.org/wiki/Entry_point#C#) => Just ignore others and focus on C# one while reading but don't skip the introduction to understand more details regarding the application's entry point
-
-* [Debugging](https://en.wikipedia.org/wiki/Debugging) and [debugger](https://en.wikipedia.org/wiki/Debugger) usage with an [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment)
 
 ***
 

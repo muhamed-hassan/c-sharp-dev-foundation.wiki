@@ -64,6 +64,10 @@ If you're a [computer science](https://github.com/muhamed-hassan/safe_planet/wik
 
 ***
 
+It's nice to have a look a bit on [code review](https://github.com/muhamed-hassan/code_review_guideline).
+
+***
+
 After mastering the basics of C# programming language, you can start with this [backend program](https://github.com/muhamed-hassan/c-sharp-backend-program).
 
 ***

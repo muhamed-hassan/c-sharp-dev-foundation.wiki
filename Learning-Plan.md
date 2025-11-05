@@ -86,6 +86,9 @@ Happy learning 😉
 
 * Lesson 9
   - [Collections](https://en.wikibooks.org/wiki/C_Sharp_Programming/The_.NET_Framework/Collections)
+    - List
+    - HashSet
+    - Dictionary
 
 * Lesson 10
   - [Exceptions Handling](https://en.wikibooks.org/wiki/C_Sharp_Programming/Exceptions)

@@ -17,6 +17,8 @@ Developing applications with estimated stable loads in nature that will be deplo
 
 Open lessons by order, then check the added links to start on.
 
+[Check the references section](https://github.com/muhamed-hassan/Foundation/wiki#references) to get more information about the required topics.
+
 Happy learning 😉
 
 ***
@@ -25,87 +27,95 @@ Happy learning 😉
 
 * Lesson 1
   - [Overview](https://en.wikipedia.org/wiki/C_Sharp_(programming_language))
-  - [Hello world to C#](https://www.w3schools.com/cs/cs_getstarted.php)
 
 * Lesson 2
-  - [Data types](https://www.w3schools.com/cs/cs_data_types.php)
-    - [Variables](https://www.w3schools.com/cs/cs_variables.php)
-    - [Type casting](https://www.w3schools.com/cs/cs_type_casting.php)
+  - Data types
+  - Variables
 
 * Lesson 3
-  - Operators:
-    - [Arithmetic](https://www.w3schools.com/cs/cs_operators.php)
-    - [Comparison](https://www.w3schools.com/cs/cs_operators_comparison.php)
-    - [Logical](https://www.w3schools.com/cs/cs_operators_logical.php)
+  - Operators 
+    - Assignment: `=`
+    - Arithmetic: `+, -, *, /, %`
+    - Comparison: `==, !=, >, >=, <, <=` 
+    - Logical: `&&, ||`
+    - Unary operators: `++, --`
+    - Operators precedence
 
 * Lesson 4
   - Flow of control
-    - Conditionals (if, if-else, switch)
-      - [if](https://www.w3schools.com/cs/cs_conditions.php), [if-else](https://www.w3schools.com/cs/cs_conditions_elseif.php)
-      - [switch](https://www.w3schools.com/cs/cs_switch.php)
-    - Loops (while, do-while, for)
-      - [while, do-while](https://www.w3schools.com/cs/cs_while_loop.php)
-      - [for](https://www.w3schools.com/cs/cs_for_loop.php)
-      - [break and continue](https://www.w3schools.com/cs/cs_break.php) 
+    - Conditionals
+      - if
+      - switch
+    - Loops
+      - while 
+      - for
+      - break and continue
 
 * Lesson 5
-  - [Namespaces](https://en.wikibooks.org/wiki/C_Sharp_Programming/Namespaces)
+  - Arrays
+    - 1 dimensional array
+      - how to declare it
+      - how to initialize it
+      - how to loop through it
 
 * Lesson 6
-  - [Arrays](https://www.w3schools.com/cs/cs_arrays.php)
-    - [Loop through an array](https://www.w3schools.com/cs/cs_arrays_loop.php)
-    - [Multidimensional arrays](https://www.w3schools.com/cs/cs_arrays_multi.php)
+  - Methods (functions)    
+    - Method types: void and non-void
+    - Parameters and arguments
+    - What is the `return` keyword?
 
 * Lesson 7
-  - [Methods (Functions)](https://www.w3schools.com/cs/cs_methods.php)
-    - [Parameters](https://www.w3schools.com/cs/cs_method_parameters.php)
-    - [Return data types](https://www.w3schools.com/cs/cs_method_parameters_return.php)
+  - What is a `class`?
+    - a template for creating an object
+    - class members: {properties, constructor, functions}
+  - What is an `object`?
+    - called an instance from a certain class
 
 * Lesson 8
-  - [Classes/Objects](https://www.w3schools.com/cs/cs_classes.php)
-  - [Constructors](https://www.w3schools.com/cs/cs_constructors.php)
-
-* Lesson 9
-  - [Object Oriented Programming](https://www.w3schools.com/cs/cs_oop.php) AKA Modeling real world problems into mental models which will be translated later into C# code
+  - Object oriented programming AKA modeling real world problems into mental models which will be translated later into C# code
     - Concepts:
-      - [Abstraction](https://www.w3schools.com/cs/cs_abstract.php), 
-        - [More details](https://en.wikibooks.org/wiki/C_Sharp_Programming/Abstract_classes)
-      - [Inheritance](https://www.w3schools.com/cs/cs_inheritance.php),
-        - [More details](https://en.wikibooks.org/wiki/C_Sharp_Programming/Inheritance) 
-      - [Polymorphism](https://www.w3schools.com/cs/cs_polymorphism.php), 
-        - [Overloading](https://www.w3schools.com/cs/cs_method_overloading.php)
-      - [Encapsulation](https://en.wikibooks.org/wiki/C_Sharp_Programming/Encapsulation)
-        - [Access modifiers](https://www.w3schools.com/cs/cs_access_modifiers.php)
-        - [Class members](https://www.w3schools.com/cs/cs_class_members.php)
-        - [Properties](https://www.w3schools.com/cs/cs_properties.php)
+      - Abstraction, 
+      - Inheritance, 
+      - Polymorphism, 
+        - Overloading and overriding functions
+      - Encapsulation
+        - Access modifiers: {public, private, protected}
+        - Class members: properties and functions
+        - Getters and setters
   - Software engineering [[Class diagram](https://en.wikipedia.org/wiki/Class_diagram)]
 
-* Lesson 10
+* Lesson 9
   - [Collections](https://en.wikibooks.org/wiki/C_Sharp_Programming/The_.NET_Framework/Collections)
 
-* Lesson 11
+* Lesson 10
   - [Exceptions Handling](https://en.wikibooks.org/wiki/C_Sharp_Programming/Exceptions)
 
-* Lesson 12
+* Lesson 11
   - [Generics](https://en.wikibooks.org/wiki/C_Sharp_Programming/Generics)    
 
-* Lesson 13
+* Lesson 12
   - [Regular Expressions](https://en.wikipedia.org/wiki/Regular_expression)
     - [Quick Reference](https://learn.microsoft.com/en-us/dotnet/standard/base-types/regular-expression-language-quick-reference)
 
+* Lesson 13
+  - [Namespaces](https://en.wikibooks.org/wiki/C_Sharp_Programming/Namespaces)
+
 * Lesson 14
-  - [Enums](https://www.w3schools.com/cs/cs_enums.php)
+  - Enums
 
 * Lesson 15
   - OS topics about files handling:
     - What is a [file](https://en.wikipedia.org/wiki/File_system)?
     - What is a [file format](https://en.wikipedia.org/wiki/File_format)?
     - What is a [file extension](https://en.wikipedia.org/wiki/Filename_extension)?
-  - File handling using programming:
-    - [Tutorial](https://www.w3schools.com/cs/cs_files.php)
+  - File handling:
+    - How to create file?
+    - How to delete a file?
+    - How to read a file?
+    - How to write to a file?
 
 * Lesson 16
-  - [Comments](https://www.w3schools.com/cs/cs_comments.php)
+  - Comments
   - [Reserved keywords](https://en.wikibooks.org/wiki/C_Sharp_Programming/Keywords)
 
 * Lesson 17

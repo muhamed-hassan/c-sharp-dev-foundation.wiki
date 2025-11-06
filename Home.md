@@ -45,6 +45,7 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 * C# programming language
   - [C# programming language - Wikibook](https://en.wikibooks.org/wiki/C_Sharp_Programming)
   - [C# 11 and .NET 7](https://drive.google.com/file/d/1hJiIuELhywAKOQW4xudYEr5BYinBX0G6/view?usp=sharing)
+  - [C# documentation](https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/)
   - [Runtime of C#](https://en.wikipedia.org/wiki/.NET)
 
 ***

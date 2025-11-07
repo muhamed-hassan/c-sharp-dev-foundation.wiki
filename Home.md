@@ -29,11 +29,6 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
   - [Lab exercises](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/Lab-exercises-of-C%23)
   - [How to debug C# applications using VS-Code IDE?](https://code.visualstudio.com/docs/csharp/debugging)
 
-* [Relational Databases Foundation](https://github.com/muhamed-hassan/foundation_relational_dbms)
-  - Replace **MySQL Server** with [Microsoft SQL Server](https://en.wikipedia.org/wiki/Microsoft_SQL_Server) using this [**`link`**](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/SQL-Server-tool)
-  - [SQL Server data types](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/SQL-Server-data-types)
-  - Starting from **Senior** level, you can go for [ORM](https://en.wikipedia.org/wiki/Entity_Framework) stuff from your context
-
 ***
 
 [Source code](https://en.wikipedia.org/wiki/Source_code) [file](https://en.wikipedia.org/wiki/Computer_file) has [extension](https://en.wikipedia.org/wiki/Filename_extension) of `.cs`

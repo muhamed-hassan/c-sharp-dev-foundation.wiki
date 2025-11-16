@@ -82,7 +82,7 @@ Happy learning 😉
         - Access modifiers: {public, private, protected}
         - Class members: properties and functions
         - Getters and setters
-  - Software engineering [[Class diagram](https://en.wikipedia.org/wiki/Class_diagram)]
+  - [Class diagram](https://en.wikipedia.org/wiki/Class_diagram)
 
 * Lesson 9
   - [Collections](https://en.wikibooks.org/wiki/C_Sharp_Programming/The_.NET_Framework/Collections)

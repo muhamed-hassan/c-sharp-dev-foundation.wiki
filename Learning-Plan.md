@@ -92,7 +92,6 @@ Happy learning 😉
     - Concepts:
       - Abstraction, 
       - Inheritance, 
-      - Polymorphism, 
         - Overloading and overriding functions
       - Encapsulation
         - Access modifiers: {public, private, protected}

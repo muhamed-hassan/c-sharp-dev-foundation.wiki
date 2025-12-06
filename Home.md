@@ -53,7 +53,7 @@ If you're a [computer science](https://github.com/muhamed-hassan/safe_planet/wik
 
 # Tools:
 
-* Happy coding with **Visual Studio IDE**
+* Happy coding with [**Visual Studio IDE**](https://en.wikipedia.org/wiki/Visual_Studio)
 
 * Get yourself familiar with the [command prompt](https://en.wikipedia.org/wiki/Cmd.exe)
   - to get more visibility, you can use this awesome 😍 command_line-tool [`CURL`](https://curl.se/docs/manpage.html)

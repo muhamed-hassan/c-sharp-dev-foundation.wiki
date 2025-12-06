@@ -82,10 +82,12 @@ Happy learning 😉
 
 * Lesson 7
   - What is a `class`?
+    - represents a type
     - a template for creating an object
     - class members: {properties, constructor, functions}
+    - has 2 types as concrete class and abstract class
   - What is an `object`?
-    - called an instance from a certain class
+    - called an instance from a concrete class
 
 * Lesson 8
   - Object oriented programming AKA modeling real world problems into mental models which will be translated later into C# code

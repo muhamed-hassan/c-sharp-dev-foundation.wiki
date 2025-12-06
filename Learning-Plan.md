@@ -114,37 +114,33 @@ Happy learning 😉
   - [Generics](https://en.wikibooks.org/wiki/C_Sharp_Programming/Generics)    
 
 * Lesson 12
-  - [Regular Expressions](https://en.wikipedia.org/wiki/Regular_expression)
-    - [Quick Reference](https://learn.microsoft.com/en-us/dotnet/standard/base-types/regular-expression-language-quick-reference)
-
-* Lesson 13
   - [Namespaces](https://en.wikibooks.org/wiki/C_Sharp_Programming/Namespaces)
 
-* Lesson 14
+* Lesson 13
   - Enums
 
-* Lesson 15
+* Lesson 14
   - File handling:
     - How to create file?
     - How to delete a file?
     - How to read a file?
     - How to write to a file?
 
-* Lesson 16
+* Lesson 15
   - Comments
   - [Reserved keywords](https://en.wikibooks.org/wiki/C_Sharp_Programming/Keywords)
 
-* Lesson 17
+* Lesson 16
   - Memory management
     - What is the [GC](https://github.com/muhamed-hassan/safe_planet/wiki/Garbage-collection-in-high-level-programming-languages)?
     - What is the [stack](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/Stack)?
     - What is the [heap](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/Heap)?
 
-* Lesson 18
+* Lesson 17
   - [List of unicode characters](https://en.wikipedia.org/wiki/List_of_Unicode_characters)
   - [What is an attribute?](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/attributes)
 
-* Lesson 19
+* Lesson 18
   - [Why we need to use **main method/function to run the application** ?](https://en.wikipedia.org/wiki/Entry_point)
     - [C# Section](https://en.wikipedia.org/wiki/Entry_point#C#) => Just ignore others and focus on C# one while reading but don't skip the introduction to understand more details regarding the application's entry point
 

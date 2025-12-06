@@ -8,6 +8,22 @@
 
 ***
 
+## Hello-world example:
+
+```
+namespace C_sharp_Project;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Hello, World!");
+    }
+}
+```
+
+***
+
 # C# programming language manufacturing purpose:
 
 Developing applications with estimated stable loads in nature that will be deployed later on backend servers.

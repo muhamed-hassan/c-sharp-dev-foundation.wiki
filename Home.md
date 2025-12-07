@@ -26,6 +26,7 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 # [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
 * [Foundation of C# Programming Language](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/Learning-Plan)
+  - [Naming convention in programming](https://en.wikipedia.org/wiki/Naming_convention_(programming))
   - [Lab exercises](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki/Lab-exercises-of-C%23)
   - [How to debug C# applications using Visual Studio IDE?](https://learn.microsoft.com/en-us/visualstudio/get-started/csharp/tutorial-debugger?view=visualstudio)
 

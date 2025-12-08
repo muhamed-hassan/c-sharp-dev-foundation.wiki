@@ -102,19 +102,22 @@ Happy learning 😉
   - [Class diagram](https://en.wikipedia.org/wiki/Class_diagram)
 
 * Lesson 9
-  - [Collections](https://en.wikibooks.org/wiki/C_Sharp_Programming/The_.NET_Framework/Collections)
-    - List
-    - HashSet
-    - Dictionary
+  - Collections (Implemented data structures in C#)
+    - Types to focus on:
+      - List implemented as an **List**
+      - Set implemented as a **HashSet**
+      - Associative array implemented as a **Dictionary**
+    - How to make each element unique in a collection using its identifier (id field)?
+      - Add the identifier into equals() and hashcode()
 
 * Lesson 10
-  - [Exceptions Handling](https://en.wikibooks.org/wiki/C_Sharp_Programming/Exceptions)
+  - Exceptions handling
 
 * Lesson 11
-  - [Generics](https://en.wikibooks.org/wiki/C_Sharp_Programming/Generics)    
+  - Generics
 
 * Lesson 12
-  - [Namespaces](https://en.wikibooks.org/wiki/C_Sharp_Programming/Namespaces)
+  - Namespaces
 
 * Lesson 13
   - Enums
@@ -132,7 +135,7 @@ Happy learning 😉
 
 * Lesson 15
   - Comments
-  - [Reserved keywords](https://en.wikibooks.org/wiki/C_Sharp_Programming/Keywords)
+  - Reserved keywords
 
 * Lesson 16
   - Memory management

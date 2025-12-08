@@ -75,8 +75,8 @@ Happy learning 😉
       - how to loop through it
 
 * Lesson 6
-  - Methods (functions)    
-    - Method types: void and non-void
+  - Functions
+    - Types: void and non-void
     - Parameters and arguments
     - What is the `return` keyword?
 
@@ -107,7 +107,7 @@ Happy learning 😉
       - List implemented as an **List**
       - Set implemented as a **HashSet**
       - Associative array implemented as a **Dictionary**
-    - How to make each element unique in a collection using its identifier (id field)?
+    - How to make each element unique in a collection using its identifier (id property)?
       - Add the identifier into equals() and hashcode()
 
 * Lesson 10

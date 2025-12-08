@@ -108,7 +108,7 @@ Happy learning 😉
       - Set implemented as a **HashSet**
       - Associative array implemented as a **Dictionary**
     - How to make each element unique in a collection using its identifier (id property)?
-      - Add the identifier into equals() and hashcode()
+      - Add the identifier into Equals() and GetHashCode()
 
 * Lesson 10
   - Exceptions handling

@@ -19,7 +19,7 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 * [Life Skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills)
 
-* [Introduction to algorithms and data structures](https://github.com/muhamed-hassan/ds_algo_intro)
+* [Operating systems](https://github.com/muhamed-hassan/operating-systems)
 
 ***
 

@@ -17,8 +17,6 @@ Periodical practice is good to sharpen your skills along the time to avoid havin
 
 # Prerequisites:
 
-* [Life Skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills)
-
 * [Computer networks](https://github.com/muhamed-hassan/computer-networks)
 
 ***

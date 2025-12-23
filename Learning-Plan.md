@@ -1,7 +1,5 @@
 ![oskar-yildiz-gy08FXeM2L4-unsplash](https://user-images.githubusercontent.com/17825804/219601333-2e1690ee-08d8-4709-a235-5ecead74c737.jpg)
 
-![8151352-Hello-World-Wallpaper](https://github.com/user-attachments/assets/609a538e-842b-4cc3-9a20-a97be21bf643)
-
 ***
 
 ![csharp-compilation-process](https://github.com/user-attachments/assets/577bd5f9-8ba5-4b21-a888-4e129f87cb26)

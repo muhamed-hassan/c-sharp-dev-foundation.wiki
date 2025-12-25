@@ -143,10 +143,6 @@ Happy learning 😉
   - [List of unicode characters](https://en.wikipedia.org/wiki/List_of_Unicode_characters)
   - [What is an attribute?](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/attributes)
 
-* Lesson 18
-  - [Why we need to use **main method/function to run the application** ?](https://en.wikipedia.org/wiki/Entry_point)
-    - [C# Section](https://en.wikipedia.org/wiki/Entry_point#C#) => Just ignore others and focus on C# one while reading but don't skip the introduction to understand more details regarding the application's entry point
-
 ***
 ***
 

@@ -1,17 +1,5 @@
 ![NET-1](https://github.com/user-attachments/assets/fa1bdabe-64f3-4b90-ae90-d21890d2bb08)
 
-# Warning ⚠️:
-
-The main objective of this repository is to qualify yourself by getting `hands-on-experience` as much as you can before joining a [standalone corporate](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Extras) in the **future** as a **Junior C# Developer**.
-
-***
-
-**Suggested duration:** 6 months
-
-Study during the spare times ⌛ between [semesters](https://en.wikipedia.org/wiki/Academic_term) to qualify 🧠 💪 yourself in the fastest possible time without [burning out](https://en.wikipedia.org/wiki/Occupational_burnout) yourself.
-
-Periodical practice is good to sharpen your skills along the time to avoid having a rusty hands.
-
 ***
 ***
 

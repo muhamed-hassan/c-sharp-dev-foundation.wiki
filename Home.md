@@ -53,7 +53,9 @@ It's nice to have a look a bit on [code review](https://github.com/muhamed-hassa
 
 ***
 
-After mastering the basics of C# programming language, you can start with this [backend program](https://github.com/muhamed-hassan/c-sharp-backend-program).
+# Where to go next:
+
+You can start learning [backend program](https://github.com/muhamed-hassan/c-sharp-backend-program).
 
 ***
 

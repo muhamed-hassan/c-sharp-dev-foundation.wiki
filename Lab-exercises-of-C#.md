@@ -1,4 +1,4 @@
-![dj1z8fz-ed15a73c-ae9c-489c-93f8-a1059bf12223](https://github.com/user-attachments/assets/1dac5723-8058-46f5-b26a-d1a7c706d050)
+![Hoover-Dam](https://github.com/user-attachments/assets/6eb87228-5ce0-4a2e-95b3-064435f262bf)
 
 ***
 ***

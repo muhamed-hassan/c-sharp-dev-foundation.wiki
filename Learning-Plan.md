@@ -76,8 +76,8 @@ Happy learning 😉
     - Concepts:
       - Abstraction, 
       - Inheritance, 
-        - Overloading and overriding functions
-        - Downcasting the parent class reference into a child class reference
+        - Code reuse        
+        - Overriding parent class functions
       - Encapsulation
         - Access modifiers: {public, private, protected}
         - Class members: properties and functions

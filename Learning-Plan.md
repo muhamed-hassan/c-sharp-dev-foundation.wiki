@@ -74,8 +74,7 @@ Happy learning 😉
 * Lesson 8
   - Object oriented programming AKA modeling real world problems into mental models which will be translated later into C# code
     - Concepts:
-      - Abstraction, 
-      - Inheritance, 
+      - Inheritance
         - Code reuse        
         - Overriding parent class functions
       - Encapsulation

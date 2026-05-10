@@ -13,6 +13,20 @@ Developing applications with estimated stable loads in nature that will be deplo
 ***
 ***
 
+# Program entry-point:
+
+```
+public class Launcher
+{
+    public static void Main()
+    {
+
+    }
+}
+```
+
+***
+
 Open lessons by order, then check the added links to start on.
 
 [Check the references section](https://github.com/muhamed-hassan/c-sharp-dev-foundation/wiki#references) to get more information about the required topics.

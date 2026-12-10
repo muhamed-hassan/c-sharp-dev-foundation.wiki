@@ -97,11 +97,11 @@ Happy learning 😉
 * Lesson 8
   - Collections (Implemented data structures in C#)
     - Types to focus on:
-      - List implemented as an **List**
-      - Set implemented as a **HashSet**
-      - Associative array implemented as a **Dictionary**
+      - List implemented as a [List](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-11.0)
+      - Set implemented as [HashSet](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.hashset-1?view=net-11.0) or [SortedSet](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.sortedset-1?view=net-11.0)
+      - Associative array implemented as [Dictionary](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.dictionary-2?view=net-11.0) or [SortedDictionary](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.sorteddictionary-2?view=net-11.0)
     - How to make each element unique in a collection using its identifier (id property)?
-      - Add the identifier into Equals() and GetHashCode()
+      - Add the identifier into [Equals()](https://learn.microsoft.com/en-us/dotnet/api/system.object.equals?view=net-11.0) and [GetHashCode()](https://learn.microsoft.com/en-us/dotnet/api/system.object.gethashcode?view=net-11.0)
 
 * Lesson 9
   - Generics

@@ -75,6 +75,8 @@ Happy learning 😉
     - Types: void and non-void
     - Parameters and arguments
     - What is the `return` keyword?
+    - Overloading functions in the same class
+      - declaring multiple functions with the same name but different in their defined arguments and maybe the return type
 
 * Lesson 7
   - What is a `class`?
@@ -87,6 +89,8 @@ Happy learning 😉
   - Code reuse through inheritance
     - parent class functions can be overridden
       - `base` keyword
+      - you might use it to discard the implementation of the defined function in the parent class with keeping its name only in order to you use your own implementation
+      - you might use it to reuse the implementation of the defined function in the parent class beside adding your own implementation
   - Encapsulation (How to form a class?)
     - Access modifiers: {public, private, protected}
     - Class members: properties and functions
